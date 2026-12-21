@@ -1,18 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addons><addon id="repository.ckernpy" name="ckernpy Kodi Repo" version="1.0.0" provider-name="ckern-py">
-  <extension point="xbmc.addon.repository" name="ckernpy Kodi Repo">
-    <dir>
-      <info compressed="false">https://ckern-py.github.io/ckernpy-kodi/zips/addons.xml</info>
-      <checksum>https://ckern-py.github.io/ckernpy-kodi/zips/addons.xml.md5</checksum>
-      <datadir zip="true">https://ckern-py.github.io/ckernpy-kodi/zips/</datadir>
-    </dir>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-    <summary>Personal Kodi skin repository</summary>
-    <description>Hosts custom Kodi skins by ckern-py.</description>
-    <platform>all</platform>
-  </extension>
-</addon><addon id="skin.seeker" name="Seeker" version="0.1.0" provider-name="ckern-py">
+<addons><addon id="skin.seeker" name="Seeker" version="0.1.0" provider-name="ckern-py">
   <requires>
     <import addon="xbmc.gui" version="5.17.0" />
   </requires>
