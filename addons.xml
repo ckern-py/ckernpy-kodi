@@ -12,7 +12,7 @@
     <description>Hosts custom Kodi skins by ckern-py.</description>
     <platform>all</platform>
   </extension>
-</addon><addon id="skin.seeker" name="Seeker" version="0.1.6" provider-name="ckern-py">
+</addon><addon id="skin.seeker" name="Seeker" version="0.1.7" provider-name="ckern-py">
   <requires>
     <import addon="xbmc.gui" version="5.17.0" />
   </requires>
